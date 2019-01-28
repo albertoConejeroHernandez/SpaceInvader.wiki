@@ -1,4 +1,4 @@
-![mina](https://raw.githubusercontent.com/albertoConejeroHernandez/PracticaBuscaminas-BASE18-19/master/mina.png)
+![mina](https://github.com/albertoConejeroHernandez/SpaceInvader/blob/master/ImagenesSpaceInvaders/iconoApp.jpg?raw=true)
 
 * [Manual de usuario](https://github.com/albertoConejeroHernandez/SpaceInvader/wiki/Manual-de-usuario-SpaceInvader)
 * [Manual de instalacion](https://github.com/albertoConejeroHernandez/SpaceInvader/wiki/Manual-de-instalacion)
