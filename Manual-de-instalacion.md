@@ -1,0 +1,1 @@
+# Por el momento no hemos sido capaces de exportar el juego a un ejecutable debido al error que producen las imagenes
